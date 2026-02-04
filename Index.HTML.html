@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayush ❤️ Sayali</title>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=DM+Sans:wght@400;600&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#FFE5F1,#E6D9FF);color:#5A4A4A;text-align:center}
+section{padding:50px 20px}
+h1,h2{font-family:'Righteous',cursive;color:#FF4D88}
+.buttons{position:relative;height:160px}
+.btn{font-family:'Fredoka',sans-serif;font-size:1.3rem;padding:15px 40px;border:none;border-radius:40px;cursor:pointer;position:absolute}
+.yes{background:#FF4D88;color:#fff;left:50%;transform:translateX(-120%)}
+.no{background:#ddd;left:50%;transform:translateX(20%)}
+.hidden{display:none}
+.card{background:#fff;border-radius:20px;padding:25px;margin:20px auto;max-width:600px}
+</style>
+</head>
+<body>
+
+<section>
+<h1>Ayush, will you be my Valentine? 💕</h1>
+<p>I’ve been wanting to ask you something very special 🥺💖</p>
+<div class="buttons">
+<button class="btn yes" onclick="sayYes()">YES 💖</button>
+<button class="btn no" id="noBtn">No 😢</button>
+</div>
+</section>
+
+<section id="content" class="hidden">
+<div class="card">
+<h2>My Letter For You 💌</h2>
+<p>
+Dear Ayush,<br><br>
+You are my comfort, my calm, my favourite person.<br>
+This isn’t just Valentine’s Day — it’s me choosing you, always.<br><br>
+Love,<br><b>Sayali ❤️</b>
+</p>
+</div>
+
+<div class="card">
+<h2>Date Ideas 🌹</h2>
+🍕 Dinner + talks<br>🎬 Movie night<br>🌅 Sunset walk<br>☕ Coffee & conversations
+</div>
+
+<div class="card">
+<h2>I love you Ayush 💋❤️</h2>
+</div>
+</section>
+
+<script>
+const noBtn=document.getElementById("noBtn");
+noBtn.addEventListener("mouseover",()=>{noBtn.style.left=Math.random()*80+"%";noBtn.style.top=Math.random()*80+"%";});
+function sayYes(){document.getElementById("content").classList.remove("hidden");}
+</script>
+
+</body>
+</html>
